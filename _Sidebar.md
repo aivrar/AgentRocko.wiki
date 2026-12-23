@@ -6,6 +6,7 @@
 - [Hardware & Components](Hardware-and-Components)
 - [Delegation & Review](Delegation-and-Review)
 - [Workspace Tools](Workspace-Tools)
+- [Rocko Apps](Rocko-Apps)
 - [Creative Engines](Creative-Engines)
 
 ---

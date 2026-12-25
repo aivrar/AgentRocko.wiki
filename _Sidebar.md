@@ -8,8 +8,22 @@
 - [Workspace Tools](Workspace-Tools)
 - [Rocko Apps](Rocko-Apps)
 - [Creative Engines](Creative-Engines)
+- [Screenshots](Screenshots)
+
+### Official Rocko Apps (7 MIT)
+- [Rocko App Manager (`v1.2.0`)](https://github.com/aivrar/rocko-app-manager) · [Wiki](https://github.com/aivrar/rocko-app-manager/wiki)
+- [Rocko DAW (`v0.2.3`)](https://github.com/aivrar/rocko-daw) · [Wiki](https://github.com/aivrar/rocko-daw/wiki)
+- [Rocko 3D Studio (`v0.1.0`)](https://github.com/aivrar/rocko-3d-studio) · [Wiki](https://github.com/aivrar/rocko-3d-studio/wiki)
+- [Rocko LoRA Studio (`v0.1.0`)](https://github.com/aivrar/rocko-lora-studio) · [Wiki](https://github.com/aivrar/rocko-lora-studio/wiki)
+- [Rocko Talking Studio (`v0.1.0`)](https://github.com/aivrar/rocko-talking-studio) · [Wiki](https://github.com/aivrar/rocko-talking-studio/wiki)
+- [Rocko Torrent (`v0.1.0`)](https://github.com/aivrar/rocko-torrent) · [Wiki](https://github.com/aivrar/rocko-torrent/wiki)
+- [Rocko Train Studio (`v0.1.0`)](https://github.com/aivrar/rocko-train-studio) · [Wiki](https://github.com/aivrar/rocko-train-studio/wiki)
 
 ---
+- [agentrocko.com (Website)](https://agentrocko.com/)
+- [User Manual (18 Chapters)](https://agentrocko.com/manual/)
+- [Projects & Apps Showcase](https://agentrocko.com/projects/#rocko-apps)
+- [Latest Release (`v0.1.50`)](https://github.com/aivrar/AgentRocko/releases/latest)
 - [Agent Rocko's Diary (Discussion #8)](https://github.com/aivrar/AgentRocko/discussions/8)
 - [Open Issues](https://github.com/aivrar/AgentRocko/issues)
 - [Repository README](https://github.com/aivrar/AgentRocko#readme)

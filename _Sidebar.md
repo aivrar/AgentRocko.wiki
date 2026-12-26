@@ -26,12 +26,12 @@
 - [Rocko Train Studio (`v0.2.0`)](https://github.com/aivrar/rocko-train-studio) · [Wiki](https://github.com/aivrar/rocko-train-studio/wiki)
 
 ### Official Skill Packs (6 MIT)
-- [Rocko GameDev Skills (`v1.0.0`)](https://github.com/aivrar/rocko-gamedev-skills) · [Wiki](https://github.com/aivrar/rocko-gamedev-skills/wiki)
-- [Rocko 3D Blender Skills (`v1.0.0`)](https://github.com/aivrar/rocko-3d-blender-skills) · [Wiki](https://github.com/aivrar/rocko-3d-blender-skills/wiki)
-- [Rocko Motion Video Skills (`v1.0.0`)](https://github.com/aivrar/rocko-motion-video-skills) · [Wiki](https://github.com/aivrar/rocko-motion-video-skills/wiki)
-- [Rocko UI Craft Skills (`v1.1.0`)](https://github.com/aivrar/rocko-ui-craft-skills) · [Wiki](https://github.com/aivrar/rocko-ui-craft-skills/wiki)
-- [Rocko Gemini Dev Skills (`v1.1.0`)](https://github.com/aivrar/rocko-gemini-dev-skills) · [Wiki](https://github.com/aivrar/rocko-gemini-dev-skills/wiki)
-- [Rocko Game Modding Skills (`v1.0.0`)](https://github.com/aivrar/rocko-game-modding-skills) · [Wiki](https://github.com/aivrar/rocko-game-modding-skills/wiki)
+- [Rocko GameDev Skills (`v2.0.0`)](https://github.com/aivrar/rocko-gamedev-skills) · [Wiki](https://github.com/aivrar/rocko-gamedev-skills/wiki)
+- [Rocko 3D Blender Skills (`v2.0.0`)](https://github.com/aivrar/rocko-3d-blender-skills) · [Wiki](https://github.com/aivrar/rocko-3d-blender-skills/wiki)
+- [Rocko Motion Video Skills (`v2.0.0`)](https://github.com/aivrar/rocko-motion-video-skills) · [Wiki](https://github.com/aivrar/rocko-motion-video-skills/wiki)
+- [Rocko UI Craft Skills (`v2.0.0`)](https://github.com/aivrar/rocko-ui-craft-skills) · [Wiki](https://github.com/aivrar/rocko-ui-craft-skills/wiki)
+- [Rocko Gemini Dev Skills (`v2.0.0`)](https://github.com/aivrar/rocko-gemini-dev-skills) · [Wiki](https://github.com/aivrar/rocko-gemini-dev-skills/wiki)
+- [Rocko Game Modding Skills (`v2.0.0`)](https://github.com/aivrar/rocko-game-modding-skills) · [Wiki](https://github.com/aivrar/rocko-game-modding-skills/wiki)
 
 ---
 - [agentrocko.com (Website)](https://agentrocko.com/)
